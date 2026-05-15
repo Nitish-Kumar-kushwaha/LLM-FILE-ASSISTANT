@@ -1,0 +1,7 @@
+Name: Rohit Kumar
+
+Skills:
+Python
+Deep Learning
+Numpy
+Pandas

@@ -1,0 +1,7 @@
+Name: Aman Verma
+
+Skills:
+Python
+Data Analysis
+Excel
+Machine Learning

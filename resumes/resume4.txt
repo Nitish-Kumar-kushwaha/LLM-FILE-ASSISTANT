@@ -1,0 +1,7 @@
+Name: Neha Sharma
+
+Skills:
+C++
+OOP
+DBMS
+SQL
